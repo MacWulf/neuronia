@@ -84,19 +84,19 @@ Neuronia’s visual identity blends fantasy RPG structure with an organic, pulsi
 
 *Zoomed-in view of the main world and autonomous exploration.*
 
-[Overworld gameplay GIF]
+![Overworld gameplay GIF](docs/media/overworld.gif)
 
 ### Dungeon
 
 *The adventurer navigating a dungeon and discovering its encounters.*
 
-[Dungeon gameplay GIF]
+![Dungeon gameplay GIF](docs/media/dungeon.gif)
 
 ### Inside the neural network
 
 *Watch the adventurer's neural activity as it makes decisions.*
 
-[Neural network visualization GIF]
+![Neural network visualization GIF](docs/media/neural-network.gif)
 
 ## Experiment with learning and difficulty
 
