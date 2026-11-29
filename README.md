@@ -138,9 +138,10 @@ This project is an attempt to build that idea into a real playable RPG.
 
 ## Downloads
 
-Public download availability is being prepared.
+Download the standalone Windows x64 build: [Neuronia v1.0.0](https://github.com/MacWulf/neuronia/releases/download/v1.0.0/Neuronia-Windows-x64.zip).
 
-When release conditions are fully ready, download information will appear here.
+SHA-256: `574fb7ff3055aed870df96f7ca9e770e35ab1e889578f0043e697cebbe345616` ([checksum file](https://github.com/MacWulf/neuronia/releases/download/v1.0.0/SHA256SUMS.txt)).
+License: [Neuronia Proprietary Software License v1.0](https://github.com/MacWulf/neuronia/releases/download/v1.0.0/Neuronia-EULA-v1.0.md).
 
 ## License
 
