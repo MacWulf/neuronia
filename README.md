@@ -84,7 +84,7 @@ Neuronia’s visual identity blends fantasy RPG structure with an organic, pulsi
 
 *Zoomed-in view of the main world and autonomous exploration.*
 
-![Overworld gameplay GIF](docs/media/overworld.gif)
+[Overworld gameplay GIF]
 
 ### Dungeon
 
