@@ -1,4 +1,4 @@
-# Neuronia
+# Neuronia – A Reinforcement Learning RPG
 
 **An autonomous neural RPG where the adventurer learns how to survive, fight, explore, and grow.**
 
@@ -14,7 +14,7 @@ Neuronia is an experimental single-player RPG built around a core idea:
 
 Instead of clicking every move, you watch an autonomous adventurer explore the world, gather resources, fight enemies, enter dungeons, craft equipment, and improve over time through multiple neural systems.
 
-## What makes Neuronia different?
+## Learn Neural Networks Through Gameplay
 
 Neuronia is not just an RPG with AI features glued on top.
 
@@ -98,13 +98,13 @@ Neuronia’s visual identity blends fantasy RPG structure with an organic, pulsi
 
 ![Dungeon gameplay GIF](docs/media/dungeon.gif)
 
-### Inside the neural network
+### Real-Time Neural Network Visualization
 
 *Watch the adventurer's neural activity as it makes decisions.*
 
 ![Neural network visualization GIF](docs/media/neural-network.gif)
 
-## Experiment with learning and difficulty
+## Train an AI Adventurer with Reinforcement Learning
 
 Neuronia allows you to adjust neural network training hyperparameters directly through the game's settings, experiment with different learning configurations, and observe how they influence the adventurer's behaviour and development.
 
