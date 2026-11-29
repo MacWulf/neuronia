@@ -2,6 +2,12 @@
 
 **An autonomous neural RPG where the adventurer learns how to survive, fight, explore, and grow.**
 
+[![Download Neuronia v1.0.0 for Windows](https://img.shields.io/badge/DOWNLOAD-NEURONIA%20v1.0.0-228B45?style=for-the-badge)](https://github.com/MacWulf/neuronia/releases/download/v1.0.0/Neuronia-Windows-x64.zip)
+
+**Free for personal, non-commercial use · Windows x64 · 261 MB**
+
+[Release details](https://github.com/MacWulf/neuronia/releases/tag/v1.0.0) · [License terms](https://github.com/MacWulf/neuronia/releases/download/v1.0.0/Neuronia-EULA-v1.0.md)
+
 Neuronia is an experimental single-player RPG built around a core idea:
 
 > The hero is not directly controlled by the player. The hero learns.
@@ -116,7 +122,7 @@ Neuronia is currently in active development.
 
 The core game loop, autonomous systems, combat, dungeon exploration, crafting, save/load, and neural runtime are already functioning and validated internally.
 
-A public-facing release is being prepared.
+The first public release, v1.0.0, is now available.
 
 ## Why this project exists
 
@@ -161,7 +167,7 @@ If you are interested in autonomous game agents, neural decision-making, experim
 
 Neuronia is designed to run as a standalone Windows application. No additional software, development tools, or AI services are required.
 
-Once the public release becomes available:
+To start playing:
 
 1. Visit the [Releases page](https://github.com/MacWulf/neuronia/releases).
 2. Download `Neuronia-Windows-x64.zip`.
