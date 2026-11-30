@@ -194,3 +194,14 @@ To start playing:
 All neural inference and training run locally on your computer.
 
 Your adventurer's progress and learned behaviour are saved locally, allowing it to continue learning across multiple gameplay sessions.
+
+## Community
+
+- [Discussions](https://github.com/MacWulf/neuronia/discussions) — discuss the game, ask questions, and share feedback.
+- [Report a bug](https://github.com/MacWulf/neuronia/issues/new?template=bug_report.yml) — report a reproducible problem.
+- [Request a feature](https://github.com/MacWulf/neuronia/issues/new?template=feature_request.yml) — suggest improvements.
+
+## Changelog
+
+- [Changelog](CHANGELOG.md) — published version history.
+- [GitHub Releases](https://github.com/MacWulf/neuronia/releases) — downloads and release notes.

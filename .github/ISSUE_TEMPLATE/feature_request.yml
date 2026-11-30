@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest an improvement to Neuronia or its player experience.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the [existing issues](https://github.com/MacWulf/neuronia/issues) for similar requests.
+        For open-ended ideas or community feedback, visit [Discussions](https://github.com/MacWulf/neuronia/discussions).
+        All submissions are public. Do not include personal or confidential information.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of improvement
+      options:
+        - Gameplay and progression
+        - Learning and neural visualization
+        - Exploration and dungeons
+        - Combat and skills
+        - Crafting and equipment
+        - User interface and accessibility
+        - Performance and compatibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem or opportunity
+      description: Describe what is missing or frustrating and why it matters to players.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+      description: Explain the desired behavior and what the player would experience.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe other approaches you have considered, if any.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include examples, mockups, or related public issues if useful.
+    validations:
+      required: false

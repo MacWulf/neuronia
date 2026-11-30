@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible problem with a public Neuronia release.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before reporting, please search the [existing issues](https://github.com/MacWulf/neuronia/issues) for duplicates.
+        Reports are public. Do not include personal information, private files, or unredacted sensitive logs.
+  - type: input
+    id: version
+    attributes:
+      label: Neuronia version
+      description: Which public release are you using?
+      placeholder: "e.g. v1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other / unknown
+    validations:
+      required: true
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: What happened?
+      description: Describe the problem, including any visible error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions and game conditions that lead to the problem.
+      placeholder: |
+        1. Start or load an adventure.
+        2. ...
+        3. Observe the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Reproducibility
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Additional environment and game context
+      description: If relevant, include GPU, CPU, Windows build, game settings, or whether the issue affects a new or existing adventure.
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Attach relevant screenshots or excerpts if available. Remove personal details, account names, and sensitive file paths first.
+    validations:
+      required: false
